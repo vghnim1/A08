@@ -115,3 +115,16 @@ section {
 	border-top: 2px solid var(--accent-color);
 	border-bottom: 2px solid var(--accent-color);
 }
+
+.speaker {
+	& h1 {
+		color: var(--accent-color);
+	}
+	& h2 {
+		color:black;
+	}
+	& p {
+		padding-top: 0.5em;
+		padding-bottom: 0.5em;
+	}
+}
